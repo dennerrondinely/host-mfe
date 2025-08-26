@@ -19,6 +19,13 @@ export default {
     rules: [
       ...Repack.getJsTransformRules(),
       ...Repack.getAssetTransformRules(),
+      {
+        test: /\.[jt]sx?$/,
+        exclude: /node_modules/,
+        use: {
+          loader: 'babel-loader',
+        },
+      },
     ],
   },
   plugins: [

@@ -38,7 +38,7 @@ export const ModulesProvider: React.FC<{ children: React.ReactNode }> = ({
         containers: modules.reduce((acc, item) => {
           return {
             ...acc,
-            [item.scriptId]: `${item.url}/${item.version}outputs/${Platform.OS}/remotes/[name][ext]`,
+            [item.scriptId]: `${item.url}/${item.version}/outputs/${Platform.OS}/remotes/[name][ext]`,
           };
         }, {}),
       });
