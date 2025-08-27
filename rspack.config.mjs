@@ -6,6 +6,9 @@ import fs from 'fs';
 const packageJsonPath = path.resolve(process.cwd(), 'package.json');
 const pkg = JSON.parse(fs.readFileSync(packageJsonPath, 'utf-8'));
 
+delete pkg.dependencies['@react-navigation/bottom-tabs']
+delete pkg.dependencies['@react-navigation/native']
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 

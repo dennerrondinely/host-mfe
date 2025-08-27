@@ -1,5 +1,7 @@
 import React from 'react';
 import {StyleSheet, Text, SafeAreaView} from 'react-native';
+import { MaterialIcons } from '@react-native-vector-icons/material-icons';
+import { colors } from '../constants/colors';
 
 type Props = {
   children: React.ReactNode;
@@ -31,7 +33,7 @@ class ErrorBoundary extends React.Component<Props, State> {
     if (this.state.hasError) {
       return (
         <SafeAreaView style={styles.container}>
-          {/* <MaterialIcons size={96} color={colors.primary} name="crisis-alert" /> */}
+          <MaterialIcons size={96} color={colors.primary} name="crisis-alert" />
           <Text style={styles.text}>{`Failed to load ${this.name}`}</Text>
         </SafeAreaView>
       );
@@ -49,7 +51,7 @@ const styles = StyleSheet.create({
   },
   text: {
     fontSize: 24,
-    color: "green",
+    color: colors.primary,
     textAlign: 'center',
   },
 });

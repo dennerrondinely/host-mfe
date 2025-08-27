@@ -1,27 +1,28 @@
 import React from 'react';
-import {StyleSheet, SafeAreaView, Text} from 'react-native';
+import { StyleSheet, SafeAreaView } from 'react-native';
+import { ProgressBar, Text } from 'react-native-paper';
+import { MaterialIcons } from '@react-native-vector-icons/material-icons';
+import { colors } from '../constants/colors';
 
 interface SplashScreenProps {
-  name: string
+  name: string;
 }
 
 const SplashScreen = ({ name }: SplashScreenProps) => {
   return (
     <SafeAreaView style={styles.container}>
-      {/* <MaterialIcons
+      <MaterialIcons
         style={styles.icon}
         size={56}
         color={colors.primary}
         name="cloud"
-      /> */}
-      <Text style={styles.text}>
-        {name} screen is loading. Please wait...
-      </Text>
-      {/* <ProgressBar
+      />
+      <Text style={styles.text}>{name} screen is loading. Please wait...</Text>
+      <ProgressBar
         style={styles.progress}
         indeterminate
         color={colors.primary}
-      /> */}
+      />
     </SafeAreaView>
   );
 };
@@ -38,7 +39,7 @@ const styles = StyleSheet.create({
     paddingVertical: 16,
     paddingHorizontal: 32,
     fontSize: 24,
-    color: "green",
+    color: colors.primary,
     textAlign: 'center',
   },
   progress: {
